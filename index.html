@@ -1,0 +1,3178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title data-translate="title">AMLBot - Comprehensive AML Compliance Solutions for Crypto</title>
+<meta name="description" data-translate="description" content="AMLBot provides advanced AML compliance solutions for crypto businesses. Use our AML bot for thorough AML checks and ensure compliance with the latest regulations."/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" type="image/png" href="https://amlbot.com/favicon.png"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+<div id="google_translate_element"></div>
+<meta http-equiv="Content-Language" content="en">
+<meta name="google" content="notranslate">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+.language-dropdown, .mobile-language-dropdown {
+    display: none;
+    position: absolute;
+    background: white;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    z-index: 1000;
+    flex-direction: column;
+}
+
+.language-dropdown {
+    right: 0;
+}
+
+
+.mobile-language-dropdown {
+    right: 10px;
+    top: 100%;
+}
+
+.language-selector-container {
+    position: relative;
+    display: inline-block;
+}
+
+.mobile-language-selector {
+    position: relative;
+}
+
+.language-option, .mobile-language-option {
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    color: #333;
+}
+
+.language-option:hover, .mobile-language-option:hover {
+    background-color: #f5f5f5;
+}
+
+.language-selector, .mobile-language-selector .language-selector {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+body {
+    background-color: #efefef;
+    color: #000000;
+    line-height: 1.6;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+.plans-section {
+    background: linear-gradient(135deg, #212265 0%, #1b3686 50%, #212265 100%);
+    color: white;
+    padding: 2rem 0 4rem;
+    margin: 2rem auto;
+    border-radius: 20px;
+    max-width: calc(100% - 40px);
+    width: 1200px;
+}
+
+.plans-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    top: 0;
+    background: white;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px; /* example height */
+    background-color: #fff;
+    z-index: 999;
+}
+
+.logo {
+    width: 140px;
+    transition: all 0.3s;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #323D46;
+    font-weight: 700;
+    opacity: 0.9;
+    transition: all 0.3s;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+nav a span {
+    font-weight: normal;
+}
+
+nav a:hover {
+    opacity: 1;
+    color: #212265;
+}
+
+.login-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.language-selector-container {
+    position: relative;
+    display: inline-block;
+}
+
+.language-selector {
+    color: #323D46;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.language-selector:hover {
+    background: rgba(0,0,0,0.05);
+}
+
+.language-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1001;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.language-selector-container:hover .language-dropdown {
+    display: flex;
+}
+
+.language-selector-container.active .language-dropdown {
+    display: flex;
+}
+
+.language-option {
+    padding: 0.5rem 1rem;
+    color: #000000;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.language-option:hover {
+    background: #f0f0f0;
+}
+
+.login-button {
+    background-color: #212265;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.login-button:hover {
+    background-color: #1b1b4d;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3.9rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    color: #bfd2ff;
+}
+
+.hero-content > div:first-child {
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+}
+
+.hero-image {
+    width: 480px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow:none;
+    max-width: 100%;
+}
+
+.plans-columns {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 3rem 0;
+}
+
+.plan-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.8rem 0;
+    transition: all 0.3s;
+}
+
+.plan-row:hover {
+    transform: translateY(-3px);
+}
+
+.plan-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    min-width: 70px;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.lite-plan .plan-title {
+    background-color: #008d5e;
+    color: white;
+    border-radius: 13px;
+}
+
+.pro-plan .plan-title {
+    background-color: #01359d;
+    color: white;
+    border-radius: 13px;
+}
+
+.pro-plus-plan .plan-title {
+    background-color: #141822;
+    color: white;
+    border-radius: 13px;
+}
+
+.plan-description {
+    flex: 1;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: rgba(255,255,255,0.9);
+}
+
+.check-wallet-button {
+    background-color: #0a4ed6;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 750;
+    font-size: 1rem;
+    transition: all 0.3s;
+    display: inine-block;
+    border: none;
+    cursor: pointer;
+}
+
+.check-wallet-button:hover {
+    background-color: #012b80;
+    transform: translateY(-2px);
+}
+
+.clients-section {
+    padding: 80px 5%;
+    text-align: center;
+    background: transparent;
+    overflow: hidden;
+}
+
+.clients-section h2 {
+    font-size: 35px;
+    font-weight: 900;
+    margin-bottom: 40px;
+    color: #000000;
+}
+
+.client-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider-container {
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+    animation: slide 30s linear infinite;
+    width: max-content;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.slide {
+    flex: 0 0 auto;
+    background: white;
+    border-radius: 20px;
+}
+
+
+.slide img {
+    height: 80px;
+    width: auto;
+    border-radius: 8px;
+    object-fit: contain;
+    max-width: 100%;
+}
+
+.metrics {
+    padding: 80px 5%;
+    background: #007aff;
+    color: white;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.metric-card {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.metric-card h3 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: white;
+}
+
+.metric-card p {
+    font-size: 18px;
+    opacity: 0.9;
+    color: white;
+}
+
+.exchange-logos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.exchange-logos img {
+    height: 30px;
+    width: auto;
+    max-width: 100%;
+}
+
+.initiatives {
+    padding: 80px 5%;
+    background: transparent;
+}
+
+.initiatives h2 {
+    font-size: 35px;
+    font-weight: 900;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.initiatives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.initiative-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    border: 1px solid #E2E8F0;
+    text-decoration: none;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.initiative-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.initiative-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.initiative-content {
+    padding: 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.read-time {
+    font-size: 14px;
+    color: #3B82F6;
+    margin-bottom: 12px;
+}
+
+.initiative-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+.initiative-card p {
+    color: #64748B;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.press-logos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.press-logos img {
+    height: 30px;
+    width: auto;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    max-width: 100%;
+}
+
+.press-logos img:hover {
+    opacity: 1;
+}
+
+.footer {
+    background: #000;
+    padding: 60px 5% 30px;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+    font-weight: bold;
+}
+
+.footer-column a:hover {
+    color: #3B82F6;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    margin-bottom: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.footer-bottom a:hover {
+    color: #3B82F6;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    font-size: 18px;
+}
+
+.social-icon:hover {
+    background: #3B82F6;
+    transform: translateY(-3px);
+}
+
+.social-networks {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-network-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.social-network-btn:hover {
+    background: #3B82F6;
+    transform: translateY(-2px);
+}
+
+.social-network-btn i {
+    font-size: 20px;
+}
+
+.services-section {
+    padding: 80px 5%;
+    background: transparent;
+    position: relative;
+}
+
+.services-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-section h2 {
+    font-size: 35px;
+    font-weight: 900;
+    margin-bottom: 16px;
+    color: #000000;
+    text-align: center;
+}
+
+.services-subtitle {
+    font-size: 18px;
+    color: #64748B;
+    text-align: center;
+    margin-bottom: 60px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.services-subtitle:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 2px;
+    background: #3B82F6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    border: 1px solid #E2E8F0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: #3B82F6;
+    margin-bottom: 1.5rem;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #000000;
+}
+.container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 60px 0 60px 80px;
+      overflow: hidden;
+      position: relative;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-top: 40px;
+      padding: 0;
+      background-color: #efefef;
+      overflow-x: hidden;
+    }
+
+    .text-content {
+      max-width: 50%;
+      z-index: 2;
+      margin-left: 70px;
+    }
+
+.hamburger {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.hamburger-box {
+  position: relative;
+  width: 34px;
+  height: 20px;
+  display: block;
+}
+
+.bar {
+  position: absolute;
+  height: 3px;
+  background-color: #000; /* change to white if dark background */
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.bar.top {
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.bar.middle {
+  width: 40%;
+  top: 8px;
+  right: 0;
+  left: auto;
+}
+
+.bar.bottom {
+  width: 70%;
+  top: 16px;
+  right: 0;
+  left: auto;
+}
+
+
+    .text-content h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      margin-left: 20px;
+    }
+
+    .text-content p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      font-weight: 300;
+      margin-left: 20px;
+       color: #333;
+    }
+
+    .demo-button {
+      background-color: #0066ff;
+      color: white;
+      font-size: 16px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      font-weight: 600;
+      margin-left: 6.5pc;
+    margin-top: 1pc;
+    margin-bottom: 6px;
+    }
+
+    .image-section {
+      position: absolute;
+      right: -200px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 1;
+    }
+
+    .image-section img {
+      width: 600px;
+      border-radius: 8px;
+    }
+
+    
+
+.service-card p {
+    color: #64748B;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 16px;
+    flex-grow: 1;
+}
+.three{
+    font-weight: 700;
+    
+}
+
+.service-link {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3B82F6;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    text-align: center;
+    margin-top: auto;
+}
+
+.service-link:hover {
+    background-color: #2563EB;
+    transform: translateY(-2px);
+}
+
+.service-card:first-child {
+    background: #1d2a3a;
+    color: #fff;
+}
+
+.service-card:first-child h3,
+.service-card:first-child p {
+    color: #fff;
+}
+
+.service-card:first-child .service-link {
+    background-color: #3B82F6;
+    color: white;
+}
+
+.mobile-menu-btn {
+    display: block;
+    background: none;
+    border: none;
+    color: #323D46;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1001;
+    margin-right: 1rem;
+}
+
+.mobile-nav {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background: white;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    padding: 2rem 1.5rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.mobile-nav.active {
+    left: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+.mobile-nav nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 300px;
+}
+
+.mobile-nav nav a {
+    color: #323D46;
+    text-decoration: none;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    transition: all 0.3s;
+    font-weight: 600;
+    text-align: center;
+}
+
+.mobile-nav nav a:hover {
+    background: rgba(0,0,0,0.05);
+    color: #212265;
+}
+
+.mobile-nav .login-section {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 2rem;
+}
+
+.mobile-nav .login-button {
+    width: 100%;
+    text-align: center;
+}
+
+.mobile-language-selector {
+    position: relative;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mobile-language-selector .language-selector {
+    color: #323D46;
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.mobile-language-dropdown {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1001;
+    display: none;
+    flex-direction: column;
+    min-width: 120px;
+}
+
+.mobile-language-selector.active .mobile-language-dropdown {
+    display: flex;
+}
+
+.mobile-language-option {
+    padding: 0.5rem 1rem;
+    color: #000000;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.mobile-language-option:hover {
+    background: #f0f0f0;
+}
+
+.mobile-nav-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    margin-bottom: 1rem;
+}
+
+.mobile-nav-close {
+    background: none;
+    border: none;
+    color: #323D46;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: transparent;
+}
+
+.mobile-menu-container {
+    display: flex;
+    align-items: center;
+    gap: 9.9rem;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.update-badge {
+    border: 2px solid rgb(54,123,226);
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.close-modal {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background: #212265;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.close-modal:hover {
+    background-color: #1b1b4d;
+}
+.section {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      margin: 30px auto;
+      max-width: 900px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    .section img {
+      max-width: 100px;
+      margin-right: 20px;
+    }
+
+    .text-contentiso {
+      flex: 1;
+    
+    }
+
+    .text-contentiso h2 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+
+    .text-contentiso p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .text-contentiso a {
+      font-weight: bold;
+      color: #0066ff;
+      text-decoration: none;
+      transition: background-color 0.3s ease, padding 0.3s ease, border-radius 0.3s ease;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .section-container {
+      padding: 40px 40px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      font-weight: 800;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      font-family: 'Segoe UI', Tahoma, Helvetica, Verdana, sans-serif;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      padding: 24px 32px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .card img {
+      width: 120px;
+      margin-right: 30px;
+      max-width: 100%;
+    }
+
+    .card-content {
+      flex: 1;
+    }
+
+    .card-content h2 {
+      font-size: 1.3em;
+      font-weight: 900;
+      margin: 0 0 10px;
+    }
+
+    .card-content ul {
+      padding-left: 20px;
+      margin: 0;
+      list-style-type: disc;
+    }
+
+    .card-content li {
+      font-size: 1em;
+      margin-bottom: 10px;
+      color: #1a1a1a;
+    }
+
+    .card-content li strong {
+      font-weight: 800;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #0066ff;
+      color: white;
+      padding: 12px 24px;
+      font-weight: bold;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #0052cc;
+    }
+
+    .text-contentiso a:hover {
+      background-color: #0066ff;
+      color: #fff;
+      border-radius: 8px;
+    }
+
+    .pricing-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .price-left {
+      flex: 1;
+    }
+
+    .price-left h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .price-left p {
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .price {
+      font-size: 36px;
+      font-weight: bold;
+      color: #6a0dad;
+    }
+
+    .price span {
+      color: #0066ff;
+    }
+
+    .contact-link {
+      font-size: 14px;
+      margin-top: 20px;
+      display: inline-block;
+      color: #111;
+      font-weight: bold;
+    }
+
+    .graphic {
+      width: 150px;
+      max-width: 100%;
+    }
+
+    .services-container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      color: #111;
+      text-align: center;
+    }
+
+    .services-subtitle {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .service-icon img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      max-width: 100%;
+    }
+
+    .service-card h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: inherit;
+      font-weight: bold;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: inherit;
+      font-weight: normal;
+    }
+
+    .service-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: #0066ff;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s ease, padding 0.3s ease, border-radius 0.3s ease;
+      padding: 6px 14px;
+      border-radius: 12px;
+      background: transparent;
+    }
+    .custom-img {
+      width: 100%;
+      max-width: 1000px;
+      border-radius: 8px;
+      margin: 20px auto;
+      display: block;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .service-link:hover {
+      background-color: #0066ff;
+      color: #fff;
+    }
+
+.chat-bubble {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    z-index: 100;
+    transition: all 0.3s;
+}
+
+.chat-bubble:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+    .amlb-team-header {
+      text-align: center;
+      font-size: 2.8rem;
+      font-weight: 900;
+      margin-bottom: 40px;
+      color: #000;
+    }
+    .amlb-team-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .amlb-team-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      width: 280px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+    }
+    .amlb-team-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .amlb-team-info {
+      padding: 16px;
+    }
+    .amlb-team-role {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 4px;
+    }
+    .amlb-team-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #000;
+      margin-bottom: 12px;
+    }
+    .amlb-socials {
+      display: flex;
+      gap: 8px;
+    }
+    .amlb-socials img {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      max-width: 100%;
+    }
+
+.chat-text {
+    margin-left: 1rem;
+}
+.amlb-root-container {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .amlb-container {
+      display: flex;
+      gap: 20px;
+      max-width: 1200px;
+      width: 100%;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .amlb-card {
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .amlb-dark {
+      background-color: #2f3a40;
+      color: white;
+    }
+    .amlb-light {
+      background-color: white;
+      color: #000;
+    }
+    .amlb-card img {
+      width: 50px;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+    .amlb-card h2 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      color: #FFFFFF;
+      font-size: 1.5rem;
+    }
+    .amlb-card ul {
+      padding-left: 20px;
+    }
+    .amlb-card ul li {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+    .amlb-note {
+      color: #6b6b6b;
+      font-size: 0.9rem;
+      margin-top: 15px;
+    }
+    .amlb-contact {
+      color: #0066ff;
+      font-weight: bold;
+      margin-top: 10px;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+.chat-title {
+    font-weight: 600;
+    color: #000000;
+}
+
+.chat-desc {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 2.5rem auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    background: transparent;
+}
+
+.faq-item {
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-bottom: gray 1px solid;
+    border-bottom-width: 1.5px;
+    background: #efefef;
+
+}
+
+.faq-question {
+    padding: 15px;
+    background-color:#efefef;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    font-size: 1rem;
+}
+
+.faq-question:after {
+    content: '+';
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.faq-question.active:after {
+    content: '-';
+}
+
+.faq-answer {
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: white;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #637381;
+}
+
+.ssheading {
+    padding: 15px;
+    background-color: transparent;
+    cursor: pointer;
+    font-weight: 900;
+    position: relative;
+    text-align: center;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px;
+}
+
+.vertical-language-selector {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+    width: 100%;
+    max-width: 300px;
+}
+
+.vertical-language-selector .language-selector {
+    width: 100%;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    background: rgba(0,0,0,0.05);
+    border-radius: 6px;
+    color: #323D46;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.vertical-language-dropdown {
+    position: relative;
+    width: 100%;
+    margin-top: 0.5rem;
+    display: none;
+    flex-direction: column;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.vertical-language-selector.active .vertical-language-dropdown {
+    display: flex;
+}
+
+.vertical-language-option {
+    padding: 0.8rem 1rem;
+    color: #000000;
+    text-decoration: none;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.vertical-language-option:hover {
+    background: #f0f0f0;
+}
+
+.amlb-team-carousel {
+    display: none;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-bottom: 20px;
+}
+
+.amlb-team-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.aml-footer {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+.footer-addresses {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.address-block {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.address-block .bold {
+  font-weight: bold;
+}
+
+.footer-certifications {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.footer-certifications img {
+  width: 60px;
+  height: auto;
+}
+
+.divider {
+  border: 1px solid #333;
+  margin: 20px 0;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.link-section h5 {
+  font-size: 12px;
+  font-weight: bold;
+  color: #aaa;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.link-section a {
+  display: block;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.link-section a:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  font-size: 10px;
+  background-color: #8343e6;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+}
+
+.icon.telegram { background-image: url('https://cdn-icons-png.flaticon.com/512/2111/2111646.png'); }
+.icon.linkedin { background-image: url('https://cdn-icons-png.flaticon.com/512/174/174857.png'); }
+.icon.x        { background-image: url('https://cdn-icons-png.flaticon.com/512/5968/5968891.png'); }
+.icon.youtube  { background-image: url('https://cdn-icons-png.flaticon.com/512/1384/1384060.png'); }
+.icon.medium   { background-image: url('https://cdn-icons-png.flaticon.com/512/5968/5968906.png'); }
+
+.amlb-team-carousel-container {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.amlb-team-carousel-card {
+    scroll-snap-align: start;
+    flex: 0 0 280px;
+}
+
+.blog-carousel {
+    display: none;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-bottom: 20px;
+}.trusted-section {
+    background: #efefef;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border: 1px solid #ddd;
+    max-width: 1200px;
+}
+
+.trusted-title {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.trusted-logos {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.trusted-logos li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.trusted-logos img {
+    height: 32px;
+    width: auto;
+    object-fit: contain;
+}
+
+.trusted-logos span {
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+}
+
+.blog-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.blog-carousel-container {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.blog-carousel-card {
+    scroll-snap-align: start;
+    flex: 0 0 300px;
+}
+
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.carousel-dot.active {
+    background-color: #212265;
+}
+
+@media (min-width: 768px) {
+    .footer-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    
+    .footer-brand {
+        flex: 1;
+        margin-right: 40px;
+    }
+    
+    .footer-addresses {
+        flex-direction: row;
+        gap: 40px;
+    }
+    
+    .address-block {
+        flex: 1;
+    }
+    
+    .footer-certifications {
+        justify-content: flex-end;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .plans-section {
+        max-width: calc(100% - 20px);
+        border-radius: 12px;
+    }
+    
+    .section-header nav,
+    .section-header .login-section {
+        display: none;
+    }
+    
+    .der {
+        flex-direction: row;
+        gap: 1rem;
+        position: sticky;
+        top: 0;
+        padding: 1rem;
+        border-radius: 0;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .plan-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .hero-image {
+        width: 100%;
+        margin-top: 2rem;
+    }.trusted-section {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .trusted-title {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .trusted-logos {
+        justify-content: center;
+        gap: 12px 20px; /* row-gap column-gap */
+    }
+
+    .trusted-logos li {
+        flex: 0 0 calc(50% - 10px); /* Two items per row with gap */
+        justify-content: center;
+    }
+    
+    .metrics-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .initiatives-grid {
+        display: none;
+    }
+    
+    .blog-carousel {
+        display: none;
+    }
+    .initiatives h2{
+        display: none;
+    }
+
+    /* Mobile layout adjustments */
+    .container {
+        flex-direction: column;
+        padding: 20px;
+        align-items: center;
+        margin-top: 60px;
+    }
+    
+    .text-content {
+        max-width: 100%;
+        margin-left: 0px;
+        text-align: center;
+        order: 1;
+        margin-right: 30px;
+    }
+    .text-contentiso {
+    flex: 1;
+    margin-left: 10px;
+    margin-right: 40px;
+}
+.text-contentiso p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-left: 40px;
+}
+.text-contentiso h2 {
+      margin-left: 20px;
+      font-size: 24px;
+    }
+    .text-contentiso a {
+    font-weight: bold;
+    color: #0066ff;
+    text-decoration: none;
+    transition: background-color 0.3s ease, padding 0.3s ease, border-radius 0.3s ease;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 45px;
+    
+}
+    
+    .image-section {
+        position: relative;
+        right: auto;
+        top: auto;
+        transform: none;
+        margin-top: 20px;
+        order: 2;
+    }
+    .amllogo {
+    width: 140px;
+    transition: all 0.3s;
+    align-content: center;
+}
+    
+    
+    .slider-container {
+        gap: 20px;
+        animation: slide-mobile 20s linear infinite;
+    }
+    
+    .services-section {
+        padding: 60px 5%;
+    }
+    
+    .services-section h2 {
+        font-size: 28px;
+    }
+    
+    .services-subtitle {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+    
+    .services-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 10px;
+    }
+    
+    .service-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        flex: 0 0 auto;
+    }
+    
+    .service-icon img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 10px;
+    }
+    .mobile-menu-btn {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1001;
+        background: none;
+        border: none;
+        padding: 0;
+        display: flex;
+        align-items: center;
+    }
+
+    .mobile-menu-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    /* Container Fix */
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        margin-top: 60px;
+        text-align: center;
+    }
+
+    .text-content {
+        max-width: 100%;
+        width: 100%;
+        padding: 0 20px;
+        margin: 0;
+    }
+
+    .text-content h1 {
+        font-size: 32px;
+        margin: 20px 0;
+        width: 100%;
+    }
+
+    .text-content p {
+        margin-bottom: 15px;
+    }
+
+    /* Demo Button Fix */
+    .demo-button {
+        margin: 20px auto;
+        display: block;
+        width: fit-content;
+    }
+
+    /* Image Section Fix */
+    .image-section {
+        position: relative;
+        margin-top: 20px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .image-section img {
+        max-width: 100%;
+        height: auto;
+    }
+    .service-card h3 {
+        margin: 10px 0;
+        font-size: 18px;
+        color: inherit;
+        font-weight: bold;
+    }
+    
+    .service-card p {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+    
+    .service-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #0066ff;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background-color 0.3s ease, padding 0.3s ease, border-radius 0.3s ease;
+        padding: 6px 14px;
+        border-radius: 12px;
+        background: transparent;
+    }
+    
+    .service-link:hover {
+        background-color: #0066ff;
+        color: #fff;
+    }
+    
+    .service-card:first-child {
+        background: #1d2a3a;
+        color: #fff;
+    }
+    
+    .service-card:first-child h3,
+    .service-card:first-child p {
+        color: #fff;
+    }
+    
+    .service-card:first-child .service-link {
+        color: white;
+        background: #3B82F6;
+    }
+    
+    .service-card:first-child .service-link:hover {
+        background-color: #2563EB;
+    }
+    
+    @keyframes slide-mobile {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .amlb-team-grid {
+        display: none;
+    }
+    
+    .amlb-team-carousel {
+        display: block;
+    }
+    
+    .faq-container {
+        padding: 0 15px;
+    }
+    
+    .faq-question {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .faq-answer {
+        padding: 0 15px;
+        font-size: 0.85rem;
+    }
+    
+    .ssheading {
+        font-size: 1.5rem;
+        padding: 10px;
+    }
+    
+    .section, .pricing-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .graphic {
+        margin-top: 20px;
+    }
+    
+    .section img {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .card img {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (min-width: 769px) {
+    .mobile-language-selector {
+        display: none;
+    }
+    
+    .blog-carousel {
+        display: none;
+    }
+    .mobile-menu-btn {
+    display: none;
+}
+.container {
+    margin-top: 110px;
+    padding-top: 30px;
+}.text-contentiso {
+      flex: 1;
+      margin-right: 80px;
+    }
+
+.image-section img {
+    width: 600px;
+    border-radius: 8px;
+    padding-bottom: 60px;
+    padding-top: 15px;
+}
+
+}
+</style>
+</head>
+<body>
+    <div id="language-data" data-default-lang="en"></div>
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <a href="/" class="logo"><img src="mainlogo.png" alt="Logo" width="140" height="40" />
+</a>
+            <button class="mobile-nav-close" id="mobileNavClose"><i class="fas fa-times"></i></button>
+        </div>
+        <nav>
+            <a href="/#products" data-translate="header.products">Products<sub>˅</sub></a>
+            <a href="/#pricing" data-translate="header.pricing">Pricing</a>
+            <a href="/what-do-we-analyze" data-translate="header.analysis">Analysis</a>
+            <a href="/#faq" data-translate="header.faq">FAQ</a>
+            <a href="https://blog.amlbot.com" data-translate="header.blog">Blog</a>
+            <a href="/about-us" data-translate="header.about">About Us<sub>˅</sub></a>
+        </nav>
+        <div class="login-section">
+            <a href="#" class="login-button" data-translate="header.login">Login</a>
+        </div>
+        <!-- Vertical Language Selector in Mobile Nav -->
+        <div class="vertical-language-selector" id="mobileLanguageSelector">
+            <div class="language-selector" data-translate="language.english">English (EN)</div>
+            <div class="vertical-language-dropdown">
+                <a href="#" class="vertical-language-option" data-lang="en" data-translate="language.english">English (EN)</a>
+                <a href="#" class="vertical-language-option" data-lang="ua" data-translate="language.ukrainian">Українська (UA)</a>
+                <a href="#" class="vertical-language-option" data-lang="ru" data-translate="language.russian">Русский (RU)</a>
+                <a href="#" class="vertical-language-option" data-lang="es" data-translate="language.spanish">Español (ES)</a>
+                <a href="#" class="vertical-language-option" data-lang="fr" data-translate="language.french">Français (FR)</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content --><div class="section-header" id="navbar">
+                <div class="header-content">
+                    <div class="mobile-menu-container">
+                        <a href="/" class="amllogo"><img src="mainlogo.png" alt="Logo" width="180" height="66" /></a>
+                        <button class="mobile-menu-btn hamburger" id="mobileMenuBtn" aria-label="Menu">
+  <span class="hamburger-box">
+    <i class="bar top"></i>
+    <i class="bar middle"></i>
+    <i class="bar bottom"></i>
+  </span>
+</button>
+                        
+                    </div>
+                    <nav class="desktop-nav">
+                        <a href="/#products" data-translate="header.products">Products</a>
+                        <a href="/#pricing" data-translate="header.pricing">Pricing</a>
+                        <a href="/what-do-we-analyze" data-translate="header.analysis">Analysis</a>
+                        <a href="/#faq" data-translate="header.faq">FAQ</a>
+                        <a href="https://blog.amlbot.com" data-translate="header.blog">Blog</a>
+                        <a href="/about-us" data-translate="header.about">About Us</a>
+                    </nav>
+                    <div class="login-section">
+                        <a href="#" class="login-button" data-translate="header.login">Login</a>
+                        <div class="language-selector-container">
+                            <div class="language-selector" data-translate="language.language">Language </div>
+                            <div class="language-dropdown">
+                                <a href="#" class="language-option" data-lang="en" data-translate="language.english">English (EN)</a>
+                                <a href="#" class="language-option" data-lang="ua" data-translate="language.ukrainian">Українська (UA)</a>
+                                <a href="#" class="language-option" data-lang="ru" data-translate="language.russian">Русский (RU)</a>
+                                <a href="#" class="language-option" data-lang="es" data-translate="language.spanish">Español (ES)</a>
+                                <a href="#" class="language-option" data-lang="fr" data-translate="language.french">Français (FR)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    <div class="container">
+    <div class="text-content">
+      <h1 style="line-height: 1.1; font-weight:1000;" data-translate="hero.title">One-stop Compliance solution for crypto  business</h1>
+      <p data-translate="hero.subtitle">The AMLBot platform automates AML / KYC procedures and reduces compliance expenses</p>
+      
+    </div>
+    <div class="image-section">
+      <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcover.9d5222c4.webp&w=1920&q=75" alt="AMLBot Screenshot" data-translate-alt="hero.image_alt" />
+    </div>
+  </div><button class="demo-button" data-translate="hero.demo_button">Request a demo</button>
+
+  <div class="trusted-section">
+    <div class="trusted-title">
+        <span data-translate="trusted.title">✅ We are trusted members of</span>
+    </div>
+    <ul class="trusted-logos">
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FINATBA.9636cc23.webp&w=96&q=75" alt="INAT" data-translate-alt="trusted.inatba">
+            <span data-translate="trusted.inatba">INATBA</span>
+        </li>
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FCDA.d7fac033.webp&w=96&q=75" alt="CDA" data-translate-alt="trusted.cda">
+            <span data-translate="trusted.cda">CDA</span>
+        </li>
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FATII.cf0e185d.webp&w=96&q=75" alt="ATII" data-translate-alt="trusted.atii">
+            <span data-translate="trusted.atii">ATII</span>
+        </li>
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLSW3.f1348f65.webp&w=96&q=75" alt="LSW3" data-translate-alt="trusted.lsw3">
+            <span data-translate="trusted.lsw3">LSW3</span>
+        </li>
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FEBA.a1002461.webp&w=96&q=75" alt="EBA" data-translate-alt="trusted.eba">
+            <span data-translate="trusted.eba">EBA</span>
+        </li>
+        <li>
+            <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FFTAHK.a46bf924.webp&w=256&q=75" alt="FTAHK" data-translate-alt="trusted.ftahk">
+            <span data-translate="trusted.ftahk">FTAHK</span>
+        </li>
+    </ul>
+</div>
+
+<section class="clients-section">
+    <h2 data-translate="clients.title">Our 300+ clients and partners</h2>
+    <div class="client-slider">
+        <div class="slider-container">
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/boxexchenger.765cb958.webp" alt="BoxExchenger" data-translate-alt="clients.boxexchenger"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/kunaio.3cdc94d8.webp" alt="Kuna.io" data-translate-alt="clients.kuna"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/cryptopnl.21b37668.webp" alt="CryptoPNL" data-translate-alt="clients.cryptopnl"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/gateio.afe6a22c.webp" alt="Gate.io" data-translate-alt="clients.gateio"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/safe3.b117d893.webp" alt="Safe3" data-translate-alt="clients.safe3"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/btse.0da3735a.webp" alt="BTSE" data-translate-alt="clients.btse"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/banana-gun.5258de44.webp" alt="Banana Gun" data-translate-alt="clients.banana_gun"></div>
+            <div class="slide"><img src="https://amlbot.com/_next/static/media/railgun.f7710a29.webp" alt="Railgun" data-translate-alt="clients.railgun"></div>
+        </div>
+    </div>
+</section>
+
+<section class="metrics">
+    <div class="metrics-grid">
+        <div class="metric-card">
+            <h3 data-translate="metrics.risky_funds">+$100 000 000</h3>
+            <p data-translate="metrics.risky_funds_desc">Amount of the risky funds detected</p>
+        </div>
+        <div class="metric-card">
+            <div class="exchange-logos">
+                <img src="https://amlbot.com/_next/static/media/binance-white.aed1452d.svg" alt="Binance" data-translate-alt="metrics.binance">
+                <img src="https://amlbot.com/_next/static/media/okx-white.32ece2b9.svg" alt="OKX" data-translate-alt="metrics.okx">
+                <img src="https://amlbot.com/_next/static/media/huobi-white.ef112ac0.svg" alt="Huobi" data-translate-alt="metrics.huobi">
+            </div>
+            <p data-translate="metrics.compliance_desc">Compliance departments that accept our AML procedures</p>
+        </div>
+        <div class="metric-card">
+            <h3 data-translate="metrics.providers_checked">60,000+</h3>
+            <p data-translate="metrics.providers_checked_desc">Service providers checked</p>
+        </div>
+    </div>
+</section>
+
+<section class="initiatives">
+    <h2 data-translate="initiatives.title">Our initiatives</h2>
+    
+    <!-- Blog grid for desktop - enlarged cards -->
+    <div class="initiatives-grid">
+        <a href="https://blog.amlbot.com/how-to-open-a-financial-institution-account-at-binance/" class="initiative-card">
+            <img src="https://amlbot.com/_next/static/media/1.de8d0749.webp" alt="Blog Post 1" data-translate-alt="initiatives.blog1_image">
+            <div class="initiative-content">
+                <div class="read-time" data-translate="initiatives.read_time">2 min read</div>
+                <h3 data-translate="initiatives.blog1_title">How to Open a Financial Institution Account at Binance</h3>
+                <p data-translate="initiatives.blog1_excerpt">How to Open a Financial Institution Account at Binance If You Are a Crypto...</p>
+            </div>
+        </a>
+        <a href="https://blog.amlbot.com/amlbot-attends-eu-crypto-regulation-round-table/" class="initiative-card">
+            <img src="https://amlbot.com/_next/static/media/2.ceb39b4c.webp" alt="Blog Post 2" data-translate-alt="initiatives.blog2_image">
+            <div class="initiative-content">
+                <div class="read-time" data-translate="initiatives.read_time">1 min read</div>
+                <h3 data-translate="initiatives.blog2_title">AMLBot Team Attends EU Crypto Regulation Round Table</h3>
+                <p data-translate="initiatives.blog2_excerpt">With the application of the Markets in Crypto Assets (MiCA) on the horizon...</p>
+            </div>
+        </a>
+        <a href="https://blog.amlbot.com/how-aml-regulations-are-changing-in-2023/" class="initiative-card">
+            <img src="https://amlbot.com/_next/static/media/3.48969de8.webp" alt="Blog Post 3" data-translate-alt="initiatives.blog3_image">
+            <div class="initiative-content">
+                <div class="read-time" data-translate="initiatives.read_time">7 min read</div>
+                <h3 data-translate="initiatives.blog3_title">How AML Regulations Are Changing in 2023</h3>
+                <p data-translate="initiatives.blog3_excerpt">Organized crime's motivation is the money perpetrators stand to make out...</p>
+            </div>
+        </a>
+    </div>
+    
+    <!-- Blog carousel for mobile -->
+    <div class="blog-carousel">
+        <div class="blog-carousel-container">
+            <div class="blog-carousel-card">
+                <a href="https://blog.amlbot.com/how-to-open-a-financial-institution-account-at-binance/" class="initiative-card">
+                    <img src="https://amlbot.com/_next/static/media/1.de8d0749.webp" alt="Blog Post 1" data-translate-alt="initiatives.blog1_image">
+                    <div class="initiative-content">
+                        <div class="read-time" data-translate="initiatives.read_time">2 min read</div>
+                        <h3 data-translate="initiatives.blog1_title">How to Open a Financial Institution Account at Binance</h3>
+                        <p data-translate="initiatives.blog1_excerpt">How to Open a Financial Institution Account at Binance If You Are a Crypto...</p>
+                    </div>
+                </a>
+            </div>
+            <div class="blog-carousel-card">
+                <a href="https://blog.amlbot.com/amlbot-attends-eu-crypto-regulation-round-table/" class="initiative-card">
+                    <img src="https://amlbot.com/_next/static/media/2.ceb39b4c.webp" alt="Blog Post 2" data-translate-alt="initiatives.blog2_image">
+                    <div class="initiative-content">
+                        <div class="read-time" data-translate="initiatives.read_time">1 min read</div>
+                        <h3 data-translate="initiatives.blog2_title">AMLBot Team Attends EU Crypto Regulation Round Table</h3>
+                        <p data-translate="initiatives.blog2_excerpt">With the application of the Markets in Crypto Assets (MiCA) on the horizon...</p>
+                    </div>
+                </a>
+            </div>
+            <div class="blog-carousel-card">
+                <a href="https://blog.amlbot.com/how-aml-regulations-are-changing-in-2023/" class="initiative-card">
+                    <img src="https://amlbot.com/_next/static/media/3.48969de8.webp" alt="Blog Post 3" data-translate-alt="initiatives.blog3_image">
+                    <div class="initiative-content">
+                        <div class="read-time" data-translate="initiatives.read_time">7 min read</div>
+                        <h3 data-translate="initiatives.blog3_title">How AML Regulations Are Changing in 2023</h3>
+                        <p data-translate="initiatives.blog3_excerpt">Organized crime's motivation is the money perpetrators stand to make out...</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="press-logos">
+        <a href="https://www.coindesk.com"><img src="https://amlbot.com/_next/static/media/coindesk.a213e5bf.svg" alt="CoinDesk" data-translate-alt="press.coindesk"></a>
+        <a href="https://decrypt.co"><img src="https://amlbot.com/_next/static/media/decrypt.a729223b.svg" alt="Decrypt" data-translate-alt="press.decrypt"></a>
+        <a href="https://cointelegraph.com"><img src="https://amlbot.com/_next/static/media/cointelegraph.e7e32c87.svg" alt="Cointelegraph" data-translate-alt="press.cointelegraph"></a>
+    </div>
+</section>
+
+<!-- Rest of your content remains the same -->
+<section class="services-section">
+    <div class="services-container">
+        <h2 data-translate="services.title">AMLBot's Services</h2>
+        <div class="services-subtitle" data-translate="services.subtitle">We provide full pack of options for safe work with crypto</div>
+        <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ficon-1.2e9d91d8.png&w=256&q=75" alt="AML Screening" data-translate-alt="services.aml_screening_image">
+        </div>
+        <h3 data-translate="services.aml_screening.title">AML/KYT screening</h3>
+        <p data-translate="services.aml_screening.description">API solutions that empower AML compliance tools within your current system. All transactions are automatically verified to comply with AML and FATF requirements and reduce your business risk exposure.</p>
+        <a href="#" class="service-link" data-translate="services.learn_more">Learn more →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ficon-2.6037b28f.png&w=128&q=75" alt="KYC for Business" data-translate-alt="services.kyc_image">
+        </div>
+        <h3 data-translate="services.kyc.title">KYC for business</h3>
+        <p data-translate="services.kyc.description">The streamlined and automated verification process empowers your business to swiftly onboard customers, reducing manual effort and mitigating identity fraud and illicit activity risks.</p>
+        <a href="#" class="service-link" data-translate="services.learn_more">Learn more →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ficon-3.0ae61e66.png&w=128&q=75" alt="AML/KYC Procedures" data-translate-alt="services.aml_procedures_image">
+        </div>
+        <h3 data-translate="services.aml_procedures.title">AML/KYC procedures</h3>
+        <p data-translate="services.aml_procedures.description">Launch your crypto venture with ease, simplicity, and confidence through our streamlined AML and KYC consulting, ensuring smooth compliance and effective risk management right from the beginning.</p>
+        <a href="#" class="service-link" data-translate="services.learn_more">Learn more →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ficon-4.3971cedf.png&w=128&q=75" alt="Corporate Accounts" data-translate-alt="services.corporate_accounts_image">
+        </div>
+        <h3 data-translate="services.corporate_accounts.title">Corporate accounts at CEX/EMI</h3>
+        <p data-translate="services.corporate_accounts.description">Streamline corporate account opening on CEX EMI with our expert assistance, ensuring your focus remains on business growth in the crypto industry.</p>
+        <a href="#" class="service-link" data-translate="services.learn_more">Learn more →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ficon-5.0aa4ce57.png&w=128&q=75" alt="Blockchain Investigations" data-translate-alt="services.blockchain_investigations_image">
+        </div>
+        <h3 data-translate="services.blockchain_investigations.title">Blockchain investigations</h3>
+        <p data-translate="services.blockchain_investigations.description">Recover stolen cryptocurrencies with AMLBot's expert blockchain investigations, swiftly identifying culprits and tracing funds for effective recovery.</p>
+        <a href="#" class="service-link" data-translate="services.learn_more">Learn more →</a>
+      </div>
+    </div>
+  </div>
+  <div class="section">
+    <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcover.b884ef36.webp&w=640&q=75" alt="ISO Certified Icon" data-translate-alt="iso.image" />
+    <div class="text-contentiso">
+      <h2 data-translate="iso.title">ISO certified</h2>
+      <p data-translate="iso.description">We continually improve our security measures to uphold trust and safety. Learn more about our certifications</p>
+      <a href="#" data-translate="iso.learn_more">Learn more →</a>
+    </div>
+  </div>
+ <picture>
+  <!-- Mobile version -->
+  <source media="(max-width: 768px)" srcset="mobile-image.png">
+  
+  <!-- Default/desktop version -->
+   <img src="image.png" alt="AMLBot interface" class="custom-img" data-translate-alt="interface.image"/>
+</picture>
+  <div class="section-container">
+    <h1 data-translate="why.title">Why AMLBot?</h1>
+    <div class="card">
+      <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F1.75737e06.webp&w=1080&q=75" alt="Target Icon" data-translate-alt="why.personalized_image">
+      <div class="card-content">
+        <h2><strong data-translate="why.personalized_title">Personalized Approach</strong></h2>
+        <ul>
+          <li data-translate="why.personalized_point1">AMLBot offers a wide range of compliance solutions customized for each client.</li>
+          <li data-translate="why.personalized_point2">We're confident in meeting your demands <strong>after helping 300+ crypto enterprises</strong> of all sizes in 25 jurisdictions.</li>
+        </ul>
+        <a href="#" class="btn" data-translate="why.discuss_button">Let's discuss</a>
+      </div>
+    </div>
+  </div>
+   <div class="amlb-root-container">
+    <div class="amlb-container">
+      <!-- Left Card -->
+      <div class="amlb-card amlb-dark">
+        <img src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F2.47534dae.webp&w=750&q=75" alt="Star Icon" data-translate-alt="platform.image" />
+        <h2 data-translate="platform.title">Integrated Compliance Platform</h2>
+        <ul>
+          <li data-translate="platform.point1">We offer KYT/Wallet Screening, KYC, AML, and more for crypto businesses.</li>
+          <li data-translate="platform.point2">AMLBot' risk scoring is based on multiple data sources, ensuring that we have the most reliable data in the industry.</li>
+          <li data-translate="platform.point3">Our user-friendly services and solutions streamline your company processes, removing compliance provider complexity.</li>
+        </ul>
+      </div>
+
+      <!-- Right Card -->
+      <div class="amlb-card amlb-light">
+        <img src=	https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F3.fa130836.webp&w=750&q=75 alt="Paper Plane Icon" data-translate-alt="support.image" />
+        <h2 data-translate="support.title">Customer Support</h2>
+        <p data-translate="support.description">
+          AMLBot understands the significance of fast, friendly customer support, thus we're always here for our clients. 24/7 support.
+        </p>
+        <p class="amlb-note" data-translate="support.note">An answer during the night may take a bit longer</p>
+        <a class="amlb-contact" href="#" data-translate="support.contact">Contact &rarr;</a>
+      </div>
+    </div>
+  </div>
+   <div class="amlb-team-header" data-translate="team.title">Meet the core team</div>
+  
+  <!-- Team Carousel for Mobile -->
+  <div class="amlb-team-carousel">
+    <div class="amlb-team-carousel-container">
+      <div class="amlb-team-carousel-card">
+        <div class="amlb-team-card">
+          <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fslava-demchuk.9e12f161.jpg&w=640&q=75" alt="Slava Demchuk" data-translate-alt="team.slava_image" />
+          <div class="amlb-team-info">
+            <div class="amlb-team-role" data-translate="team.slava_role">Co-Founder</div>
+            <div class="amlb-team-name" data-translate="team.slava_name">Slava Demchuk</div>
+            <div class="amlb-socials">
+              <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+              <i class="fa-brands fa-x-twitter"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="amlb-team-carousel-card">
+        <div class="amlb-team-card">
+          <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsid-panda.a9a3889b.jpg&w=640&q=75" data-translate-alt="team.sid_image" />
+          <div class="amlb-team-info">
+            <div class="amlb-team-role" data-translate="team.sid_role">Blockchain Analyst</div>
+            <div class="amlb-team-name" data-translate="team.sid_name">Sid Panda</div>
+            <div class="amlb-socials">
+              <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="amlb-team-carousel-card">
+        <div class="amlb-team-card">
+          <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fanmol-jain.7e00de3d.jpg&w=640&q=75" data-translate-alt="team.anmol_image" />
+          <div class="amlb-team-info">
+            <div class="amlb-team-role" data-translate="team.anmol_role">VP</div>
+            <div class="amlb-team-name" data-translate="team.anmol_name">Anmol Jain</div>
+            <div class="amlb-socials">
+              <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+  
+  <!-- Team Grid for Desktop -->
+  <div class="amlb-team-grid">
+    <div class="amlb-team-card">
+      <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fslava-demchuk.9e12f161.jpg&w=640&q=75" alt="Slava Demchuk" data-translate-alt="team.slava_image" />
+      <div class="amlb-team-info">
+        <div class="amlb-team-role" data-translate="team.slava_role">Co-Founder</div>
+        <div class="amlb-team-name" data-translate="team.slava_name">Slava Demchuk</div>
+        <div class="amlb-socials">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+          <i class="fa-brands fa-x-twitter"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="amlb-team-card">
+      <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsid-panda.a9a3889b.jpg&w=640&q=75" data-translate-alt="team.sid_image" />
+      <div class="amlb-team-info">
+        <div class="amlb-team-role" data-translate="team.sid_role">Blockchain Analyst</div>
+        <div class="amlb-team-name" data-translate="team.sid_name">Sid Panda</div>
+        <div class="amlb-socials">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+        </div>
+      </div>
+    </div>
+
+    <div class="amlb-team-card">
+      <img class="amlb-team-img" src="https://amlbot.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fanmol-jain.7e00de3d.jpg&w=640&q=75" data-translate-alt="team.anmol_image" />
+      <div class="amlb-team-info">
+        <div class="amlb-team-role" data-translate="team.anmol_role">VP</div>
+        <div class="amlb-team-name" data-translate="team.anmol_name">Anmol Jain</div>
+        <div class="amlb-socials">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" data-translate-alt="social.linkedin" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="faq-container">
+        <h1>
+         <div class="ssheading" data-translate="faq.title"> FAQs</div>
+        </h1>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question1">What does the AMLBot check show?</div>
+            <div class="faq-answer" data-translate="faq.answer1">
+                The basic AMLBot check result includes risk score percentage, sources of risk, and belonging to the blacklist.
+
+In addition, the check result may include various optional information about the address, such as belonging to the cluster, actual balance, and transferred funds amount.
+
+The check result may be incomplete in relation to the described data if the necessary information is missing.
+
+Please note that for blockchains that are in the limited mode, clustering and percentage value of the check risk score are not available. A risk score can be provided for a counterparty only if it relates to an entity.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question2">What does the percentage risk score mean?</div>
+            <div class="faq-answer" data-translate="faq.answer2">
+               The overall risk score (percentage) is the probability that the address is associated with illegal activity.
+
+AMLBot finds connections of a checked address to other addresses on the blockchain and with entities of different categories, each with a different conditional risk score, and calculates the overall risk score based on those connections.
+
+The overall risk score calculation takes into account the risk severity of connections found. For example, in the case of connections to entity categories Mining (0% risk) and Darknet (100% risk), the risk impact of Darknet, as a more risky category, will be higher, and Mining will have less weight in the risk assessment.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question3">What do the sources of risk mean?</div>
+            <div class="faq-answer" data-translate="faq.answer3">
+                AMLBot checks the specified wallet address for connections to known blockchain services - entities. AMLBot conventionally groups these services into groups with different risk levels of illegal activity - entity categories.
+
+The AML check shows the connections of the checked address to these entity categories as the sources of risk, with which the address interacted, and the percentage of funds transferred from/to these services.
+
+Based on all the sources of risk, an overall risk score is calculated, which helps the user to make further decisions about the assets.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question4">What is the difference between an address and a transaction checks?</div>
+            <div class="faq-answer" data-translate="faq.answer4">
+               An address check is an analysis of all its connections to other addresses and entities on blockchains, considering incoming and outgoing funds movement.<br>
+
+A transaction check process differs from the address check, and the result depends on your side in the transaction. The overall risk score always relates to the counterparty.<br>
+
+To check a transaction you need to specify the TxID and the destination address of the transaction and select your side in the transaction:<br>
+- Recipient (you got a deposit to your wallet) - the addresses from which the funds were received are checked. The sources of risk describe the services from which the TX senders accumulated the transferred funds with a percentage breakdown.<br>
+- Sender (you made a withdrawal from your wallet) - the wallet that received the funds is checked. The sources of risk describe all connections of the recipient address with a percentage breakdown.<br>
+
+Thus, when checking a transaction, the risks for the recipient are checked if you receive funds, and the risks for the sender if you send funds.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question5">How do I understand risk assessment?</div>
+            <div class="faq-answer" data-translate="faq.answer5">
+                Each client determines for himself what percentage of risk is acceptable for him. Conventionally, the risk score can be divided as follows:<br>
+- 0-25% is a clean wallet/transaction;<br>
+- 25-75% is the average level of risk;<br>
+- 75%+ such a wallet/transaction is considered risky.<br>
+It is also worth paying attention to the red sources of risk in the detailed analysis, described in page
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question6">What cryptocurrencies does AMLBot analyze?</div>
+            <div class="faq-answer" data-translate="faq.answer6">
+               AMLBot supports all major blockchains and tokens on them. We are constantly adding support for additional cryptocurrencies. You can always check the up-to-date list of supported cryptocurrencies in web dashboard or in API Documentation .
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question7">How does AMLBot help to protect you against blocking?</div>
+            <div class="faq-answer" data-translate="faq.answer7">
+                By checking counterparties' wallets before a transaction, you can reject their assets if the risk score is high. Also, before transferring funds to other services, you can check your wallet address and save the result (make a screenshot).
+
+If the check shows that your assets had no connection with illegal activity and the service blocked you, you can provide the saved result to confirm the purity of your assets.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question8">The risk is higher than 50%, but I am certain that the address is reliable. What to do?</div>
+            <div class="faq-answer" data-translate="faq.answer8">
+                The check results are based on the international databases, which are constantly updated. So an address that had 0% risk yesterday may have received or given the asset to a risky counterparty today. In this case, the risk score will change. If you want to be sure of the result and determine what the cause of the high risk is, we can do a detailed check for you. To do it, email us at info@amlbot.com
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question9">How often are checks recommended to do?</div>
+            <div class="faq-answer" data-translate="faq.answer9">
+                An answer to this question depends on your unique risk model. The general recommendation would be to perform an AML check every time you interact with an unknown wallet or a smart contract.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question10">How quickly is the balance replenished?</div>
+            <div class="faq-answer" data-translate="faq.answer10">
+                After transaction confirmation, the balance is replenished:
+• up to 10 minutes if the payment was made within 24 hours after the invoice was issued,<br>
+• up to 25 minutes if the payment was made after 24 hours after the invoice issuance. Overall, BTC, ETH, USDT, and fiat are processed faster than other cryptocurrencies.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" data-translate="faq.question11">How does AMLBot ensure data protection?</div>
+            <div class="faq-answer" data-translate="faq.answer11">
+                AMLBot safeguards data by adhering to rigorous standards, as validated by our ISO 9001 and ISO 27001 certifications.<br>
+
+Our ISO 9001 certification highlights our commitment to delivering consistent quality and enhancing customer satisfaction. More crucially, our ISO 27001 certification demonstrates our dedication to maintaining high standards of information security, ensuring the protection of sensitive data, and achieving regulatory compliance.<br>
+
+Learn more about our certifications here.
+            </div>
+        </div>
+    </div>
+
+<!-- Updated Footer Section -->
+<footer class="aml-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <!-- AMLBot Logo from nav bar -->
+      <img src="footlogo.png" alt="Logo" width="140" height="40" />
+      
+      <div class="footer-addresses">
+        <div class="address-block">
+          <strong data-translate="footer.global">GLOBAL:</strong><br />
+          <span class="bold" data-translate="footer.company_name">SAFELEMENT LIMITED</span>,<br />
+          <span data-translate="footer.address1">OFFICE 1111, SUITE 1102, LEE GARDEN ONE, 33 HYSAN AVENUE,</span><br />
+          <span data-translate="footer.address2">CAUSEWAY BAY, HONG KONG</span>
+        </div>
+        <div class="address-block">
+          <strong data-translate="footer.eu">EUROPEAN UNION:</strong><br />
+          <span class="bold" data-translate="footer.eu_company">SAFE3 UAB</span><br />
+          <span data-translate="footer.reg_code">REGISTRATION CODE: 306141950</span><br />
+          <span data-translate="footer.eu_address">ADDRESS: VILNIUS, J. JASINSKIO G. 16B, LT-03163</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-certifications">
+      <img src="https://amlbot.com/_next/static/media/iso-9001-white.7dccc3d9.svg" alt="ISO 9001" data-translate-alt="footer.iso9001" />
+      <img src="https://amlbot.com/_next/static/media/iso-27001-white.1f882c82.svg" alt="ISO 27001" data-translate-alt="footer.iso27001" />
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <div class="footer-links">
+    <div class="link-section">
+      <h5 data-translate="footer.for_business">FOR BUSINESS</h5>
+      <a href="#" data-translate="footer.transaction_monitoring">Transaction Monitoring</a>
+      <a href="#" data-translate="footer.kyt">KYT</a>
+      <a href="#" data-translate="footer.kyc_kyb">KYC/KYB</a>
+      <a href="#" data-translate="footer.amlbot_tracer">AMLBot <span class="badge" data-translate="footer.tracer">Tracer</span></a>
+      <a href="#" data-translate="footer.aml_training">AML Training</a>
+      <a href="#" data-translate="footer.consulting">Consulting</a>
+    </div>
+    <div class="link-section">
+      <h5 data-translate="footer.for_personal">FOR PERSONAL USE</h5>
+      <a href="#" data-translate="footer.aml_chat">AML Chat Bot</a>
+      <a href="#" data-translate="footer.investigation">Investigation</a>
+    </div>
+    <div class="link-section">
+      <h5 data-translate="footer.company">COMPANY</h5>
+      <a href="#" data-translate="footer.about">About Us</a>
+      <a href="#" data-translate="footer.analysis">Analysis</a>
+      <a href="#" data-translate="footer.certifications">Certifications</a>
+      <a href="#" data-translate="footer.blog">Blog</a>
+      <a href="#" data-translate="footer.press_kit">Press kit</a>
+      <a href="#" data-translate="footer.careers">Careers</a>
+    </div>
+    <div class="link-section">
+      <h5 data-translate="footer.social_networks">SOCIAL NETWORKS</h5>
+      <a href="#"><i class="icon telegram"></i> <span data-translate="footer.telegram">Telegram</span></a>
+      <a href="#"><i class="icon linkedin"></i> <span data-translate="footer.linkedin">LinkedIn</span></a>
+      <a href="#"><i class="icon x"></i> <span data-translate="footer.x">X</span></a>
+      <a href="#"><i class="icon youtube"></i> <span data-translate="footer.youtube">YouTube</span></a>
+      <a href="#"><i class="icon medium"></i> <span data-translate="footer.medium">Medium</span></a>
+    </div>
+  </div>
+</footer>
+
+<div class="chat-bubble">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="#212265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="chat-text">
+        <div class="chat-title" data-translate="chat.title">Hi! How can I assist you?</div>
+        <div class="chat-desc" data-translate="chat.description">Our support team is here to help</div>
+    </div>
+</div>
+<div id="demo-modal" class="modal">
+    <div class="modal-content">
+        <h2 data-translate="modal.demo_title">Demo Request Received</h2>
+        <p data-translate="modal.demo_message">Thank you for your interest! Our team will contact you shortly to schedule a demo.</p>
+        <button class="close-modal" data-translate="modal.close">Close</button>
+    </div>
+</div>
+<div id="interactive-modal" class="modal">
+    <div class="modal-content">
+        <h2 data-translate="modal.wallet_title">Wallet Check Simulation</h2>
+        <p data-translate="modal.wallet_message">This is a simulation of our wallet checking functionality. In a real implementation, this would connect to our AML analysis system.</p>
+        <p data-translate="modal.wallet_result">✅ Simulated check complete - No risks detected</p>
+        <button class="close-modal" data-translate="modal.close">Close</button>
+    </div>
+</div>
+<script>
+// Store original hardcoded content
+const originalContent = {};
+
+// Current language state - starts as 'none' to indicate hardcoded content
+let currentLanguage = 'none';
+
+// Language display options for the selector UI
+const languageOptions = {
+    'en': 'English (EN)',
+    'ua': 'Українська (UA)',
+    'ru': 'Русский (RU)',
+    'es': 'Español (ES)',
+    'fr': 'Français (FR)'
+};
+
+// Store original content before any translations
+function storeOriginalContent() {
+    document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        originalContent[key] = el.textContent;
+    });
+    
+    document.querySelectorAll('[data-translate-alt]').forEach(el => {
+        const key = el.getAttribute('data-translate-alt');
+        originalContent[key] = el.getAttribute('alt');
+    });
+}
+
+// Apply translations to the page
+function applyTranslations() {
+    // If English is selected or no language selected, keep hardcoded content
+    if (currentLanguage === 'en' || currentLanguage === 'none') {
+        restoreOriginalContent();
+        return;
+    }
+    
+    // For other languages, load from their JSON files
+    // This part would be handled by your language-switcher.js
+    updateLanguageSelector();
+}
+
+// Restore original content
+function restoreOriginalContent() {
+    document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        if (originalContent[key]) {
+            el.textContent = originalContent[key];
+        }
+    });
+    
+    document.querySelectorAll('[data-translate-alt]').forEach(el => {
+        const key = el.getAttribute('data-translate-alt');
+        if (originalContent[key]) {
+            el.setAttribute('alt', originalContent[key]);
+        }
+    });
+}
+
+// Update language selector text
+function updateLanguageSelector() {
+    const desktopSelector = document.querySelector('.language-selector');
+    const mobileSelector = document.querySelector('.mobile-language-selector .language-selector');
+    
+    if (currentLanguage === 'none') {
+        if (desktopSelector) desktopSelector.innerHTML = `Language <span>˅</span>`;
+        if (mobileSelector) mobileSelector.innerHTML = `Language <span>˅</span>`;
+    } else {
+        if (desktopSelector) desktopSelector.innerHTML = `${languageOptions[currentLanguage]}<span>˅</span>`;
+        if (mobileSelector) mobileSelector.innerHTML = `${languageOptions[currentLanguage]}<span>˅</span>`;
+    }
+}
+
+// Change language
+function changeLanguage(lang) {
+    if (currentLanguage === lang) return;
+    
+    // First time language is selected
+    if (currentLanguage === 'none') {
+        storeOriginalContent();
+    }
+    
+    currentLanguage = lang;
+    applyTranslations();
+    localStorage.setItem('preferredLanguage', lang);
+}
+
+// Mobile menu functionality
+const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+const mobileNavClose = document.getElementById("mobileNavClose");
+const mobileNav = document.getElementById("mobileNav");
+const overlay = document.getElementById("overlay");
+const navbar = document.getElementById("navbar");
+
+function toggleMobileMenu() {
+    mobileNav.classList.toggle("active");
+    overlay.classList.toggle("active");
+    navbar.style.display = mobileNav.classList.contains("active") ? "none" : "flex";
+    document.body.style.overflow = mobileNav.classList.contains("active") ? "hidden" : "";
+}
+
+if (mobileMenuBtn) mobileMenuBtn.addEventListener("click", toggleMobileMenu);
+if (mobileNavClose) mobileNavClose.addEventListener("click", toggleMobileMenu);
+if (overlay) overlay.addEventListener("click", toggleMobileMenu);
+
+// Close mobile menu when clicking on nav links
+document.querySelectorAll(".mobile-nav a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        mobileNav.classList.remove("active");
+        overlay.classList.remove("active");
+        navbar.style.display = "flex";
+        document.body.style.overflow = "";
+    });
+});
+
+// Scrolled header
+window.addEventListener("scroll", function() {
+    if (navbar.style.display !== "none") {
+        window.scrollY > 10 ? navbar.classList.add("scrolled") : navbar.classList.remove("scrolled");
+    }
+});
+
+// Language selector functionality
+document.querySelector('.language-selector')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.querySelector('.language-dropdown').style.display = 'flex';
+});
+
+document.querySelector('.language-selector-container')?.addEventListener('mouseenter', function() {
+    document.querySelector('.language-dropdown').style.display = 'flex';
+});
+
+document.querySelector('.language-selector-container')?.addEventListener('mouseleave', function() {
+    document.querySelector('.language-dropdown').style.display = 'none';
+});
+
+// Vertical language selector functionality
+const verticalLanguageSelector = document.querySelector('.vertical-language-selector');
+if (verticalLanguageSelector) {
+    const verticalLanguageSelectorBtn = verticalLanguageSelector.querySelector('.language-selector');
+    
+    verticalLanguageSelectorBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        verticalLanguageSelector.classList.toggle('active');
+    });
+}
+
+// Close language dropdown when clicking outside
+document.addEventListener('click', function(e) {
+    if (!verticalLanguageSelector?.contains(e.target)) {
+        verticalLanguageSelector?.classList.remove('active');
+    }
+    
+    if (!document.querySelector('.language-selector-container')?.contains(e.target)) {
+        document.querySelector('.language-dropdown').style.display = 'none';
+    }
+});
+
+// Chat bubble
+document.querySelector(".chat-bubble")?.addEventListener("click", function() {
+    alert("This would open a live chat interface in a real implementation.");
+});
+
+// Modal close buttons
+document.querySelectorAll(".close-modal").forEach(function(btn) {
+    btn.addEventListener("click", function() {
+        this.closest(".modal").style.display = "none";
+    });
+});
+
+// Close modal when clicking outside
+document.querySelectorAll(".modal").forEach(function(modal) {
+    modal.addEventListener("click", function(e) {
+        if (e.target === this) {
+            this.style.display = "none";
+        }
+    });
+});
+
+// Demo button functionality
+document.querySelector(".demo-button")?.addEventListener("click", function() {
+    document.getElementById("demo-modal").style.display = "flex";
+});
+
+// Interactive elements
+document.querySelectorAll(".service-link, .btn").forEach(function(button) {
+    button.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.getElementById("interactive-modal").style.display = "flex";
+    });
+});
+
+// Infinite slider
+const sliderContainer = document.querySelector(".slider-container");
+const slides = document.querySelectorAll(".slide");
+
+if (slides.length > 0 && sliderContainer) {
+    slides.forEach(function(slide) {
+        const clone = slide.cloneNode(true);
+        sliderContainer.appendChild(clone);
+    });
+}
+
+// FAQ functionality
+document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+        document.querySelectorAll('.faq-question').forEach(q => {
+            if (q !== question && q.classList.contains('active')) {
+                q.classList.remove('active');
+                const answer = q.nextElementSibling;
+                answer.style.maxHeight = null;
+            }
+        });
+        
+        question.classList.toggle('active');
+        const answer = question.nextElementSibling;
+        if (answer.style.maxHeight) {
+            answer.style.maxHeight = null;
+        } else {
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+    });
+});
+
+// Language selector options
+document.querySelectorAll('.language-option, .vertical-language-option').forEach(option => {
+    option.addEventListener('click', function(e) {
+        e.preventDefault();
+        const lang = this.getAttribute('data-lang');
+        changeLanguage(lang);
+        
+        document.querySelector('.language-dropdown').style.display = 'none';
+        document.querySelector('.vertical-language-selector').classList.remove('active');
+    });
+});
+
+// Initialize when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    // Store original content immediately
+    storeOriginalContent();
+    
+    // Set default language to English (but keep hardcoded content)
+    currentLanguage = 'en';
+    updateLanguageSelector();
+    
+    // Team Carousel Functionality
+    const carousel = document.querySelector('.amlb-team-carousel');
+    const blogCarousel = document.querySelector('.blog-carousel');
+    
+    if (carousel) {
+        const carouselContainer = document.querySelector('.amlb-team-carousel-container');
+        const dots = document.querySelectorAll('.amlb-team-carousel + .carousel-indicator .carousel-dot');
+        let currentIndex = 0;
+
+        carousel.addEventListener('scroll', () => {
+            const scrollPosition = carousel.scrollLeft;
+            const cardWidth = carouselContainer.children[0].offsetWidth;
+            const newIndex = Math.round(scrollPosition / cardWidth);
+            
+            if (newIndex !== currentIndex) {
+                currentIndex = newIndex;
+                updateDots(dots, currentIndex);
+            }
+        });
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const index = parseInt(dot.getAttribute('data-index'));
+                const cardWidth = carouselContainer.children[0].offsetWidth;
+                carousel.scrollTo({
+                    left: index * cardWidth,
+                    behavior: 'smooth'
+                });
+                currentIndex = index;
+                updateDots(dots, currentIndex);
+            });
+        });
+    }
+    
+    if (blogCarousel) {
+        const blogCarouselContainer = document.querySelector('.blog-carousel-container');
+        const blogDots = document.querySelectorAll('.blog-carousel + .carousel-indicator .carousel-dot');
+        let blogCurrentIndex = 0;
+
+        blogCarousel.addEventListener('scroll', () => {
+            const scrollPosition = blogCarousel.scrollLeft;
+            const cardWidth = blogCarouselContainer.children[0].offsetWidth;
+            const newIndex = Math.round(scrollPosition / cardWidth);
+            
+            if (newIndex !== blogCurrentIndex) {
+                blogCurrentIndex = newIndex;
+                updateDots(blogDots, blogCurrentIndex);
+            }
+        });
+
+        blogDots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const index = parseInt(dot.getAttribute('data-index'));
+                const cardWidth = blogCarouselContainer.children[0].offsetWidth;
+                blogCarousel.scrollTo({
+                    left: index * cardWidth,
+                    behavior: 'smooth'
+                });
+                blogCurrentIndex = index;
+                updateDots(blogDots, blogCurrentIndex);
+            });
+        });
+    }
+
+    function updateDots(dots, currentIndex) {
+        dots.forEach((dot, index) => {
+            if (index === currentIndex) {
+                dot.classList.add('active');
+            } else {
+                dot.classList.remove('active');
+            }
+        });
+    }
+
+    // Initialize AOS
+    AOS.init({
+        disable: false,
+        startEvent: 'DOMContentLoaded',
+        initClassName: 'aos-init',
+        animatedClassName: 'aos-animate',
+        useClassNames: false,
+        disableMutationObserver: false,
+        debounceDelay: 50,
+        throttleDelay: 99,
+        offset: 120,
+        delay: 0,
+        duration: 400,
+        easing: 'ease',
+        once: false,
+        mirror: false,
+        anchorPlacement: 'top-bottom'
+    });
+});
+</script>
+<script src="js/language-switcher.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>

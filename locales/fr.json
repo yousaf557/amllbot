@@ -1,0 +1,232 @@
+{
+  "title": "AMLBot - Solutions complètes de conformité AML pour la crypto",
+  "description": "AMLBot fournit des solutions avancées de conformité AML pour les entreprises crypto. Utilisez notre bot AML pour des vérifications AML approfondies et assurez la conformité avec les dernières réglementations.",
+  "header": {
+    "products": "Produits",
+    "pricing": "Tarification",
+    "analysis": "Analyse",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "about": "À propos",
+    "login": "Connexion"
+  },
+  "language": {
+    "language": "Langue",
+    "english": "Anglais (EN)",
+    "ukrainian": "Ukrainien (UA)",
+    "russian": "Russe (RU)",
+    "spanish": "Espagnol (ES)",
+    "french": "Français (FR)"
+  },
+  "hero": {
+    "title": "Solution de conformité tout-en-un pour les entreprises crypto",
+    "hero": "La plateforme AMLBot automatise les procédures AML/KYC et réduit les coûts de conformité",
+    "demo_button": "Demander une démo",
+    "image_alt": "Capture d'écran AMLBot"
+  },
+  "trusted": {
+    "title": "✅ Nous sommes membres de confiance de",
+    "inatba": "INATBA",
+    "cda": "CDA",
+    "atii": "ATII",
+    "lsw3": "LSW3",
+    "eba": "EBA",
+    "ftahk": "FTAHK"
+  },
+  "clients": {
+    "title": "Nos 300+ clients et partenaires",
+    "boxexchenger": "BoxExchenger",
+    "kuna": "Kuna.io",
+    "cryptopnl": "CryptoPNL",
+    "gateio": "Gate.io",
+    "safe3": "Safe3",
+    "btse": "BTSE",
+    "banana_gun": "Banana Gun",
+    "railgun": "Railgun"
+  },
+  "metrics": {
+    "risky_funds": "+100 000 000 $",
+    "risky_funds_desc": "Montant des fonds à risque détectés",
+    "binance": "Binance",
+    "okx": "OKX",
+    "huobi": "Huobi",
+    "compliance_desc": "Départements de conformité qui acceptent nos procédures AML",
+    "providers_checked": "60 000+",
+    "providers_checked_desc": "Fournisseurs de services vérifiés"
+  },
+  "initiatives": {
+    "title": "Nos initiatives",
+    "read_time": "2 min de lecture",
+    "blog1_title": "Comment ouvrir un compte institutionnel chez Binance",
+    "blog1_excerpt": "Comment ouvrir un compte institutionnel chez Binance si vous êtes une entreprise crypto...",
+    "blog1_image": "Article de blog 1",
+    "blog2_title": "AMLBot participe à une table ronde sur la régulation crypto en UE",
+    "blog2_excerpt": "Avec l'application prochaine du règlement MiCA sur les marchés des crypto-actifs...",
+    "blog2_image": "Article de blog 2",
+    "blog3_title": "Comment les régulations AML évoluent en 2023",
+    "blog3_excerpt": "La motivation du crime organisé est l'argent que les auteurs peuvent tirer...",
+    "blog3_image": "Article de blog 3"
+  },
+  "press": {
+    "coindesk": "CoinDesk",
+    "decrypt": "Decrypt",
+    "cointelegraph": "Cointelegraph"
+  },
+  "services": {
+    "title": "Services AMLBot",
+    "subtitle": "Nous offrons toutes les options pour travailler en sécurité avec la crypto",
+    "aml_screening": {
+      "title": "Contrôle AML/KYT",
+      "description": "Solutions API qui renforcent les outils de conformité AML dans votre système actuel. Toutes les transactions sont automatiquement vérifiées pour se conformer aux exigences AML et FATF et réduire l'exposition aux risques de votre entreprise.",
+      "image": "Contrôle AML"
+    },
+    "kyc": {
+      "title": "KYC pour entreprises",
+      "description": "Le processus de vérification rationalisé et automatisé permet à votre entreprise d'intégrer rapidement les clients, réduisant l'effort manuel et atténuant les risques de fraude d'identité et d'activité illicite.",
+      "image": "KYC pour entreprises"
+    },
+    "aml_procedures": {
+      "title": "Procédures AML/KYC",
+      "description": "Lancez votre entreprise crypto avec facilité, simplicité et confiance grâce à notre conseil en AML et KYC, garantissant une conformité fluide et une gestion efficace des risques dès le début.",
+      "image": "Procédures AML/KYC"
+    },
+    "corporate_accounts": {
+      "title": "Comptes d'entreprise chez CEX/EMI",
+      "description": "Simplifiez l'ouverture de comptes d'entreprise sur CEX EMI avec notre assistance experte, vous permettant de vous concentrer sur la croissance de votre entreprise dans l'industrie crypto.",
+      "image": "Comptes d'entreprise"
+    },
+    "blockchain_investigations": {
+      "title": "Enquêtes blockchain",
+      "description": "Récupérez les cryptomonnaies volées grâce aux enquêtes blockchain expertes d'AMLBot, identifiant rapidement les coupables et traçant les fonds pour un recouvrement efficace.",
+      "image": "Enquêtes blockchain"
+    },
+    "learn_more": "En savoir plus →"
+  },
+  "iso": {
+    "title": "Certifié ISO",
+    "description": "Nous améliorons continuellement nos mesures de sécurité pour maintenir la confiance et la sécurité. En savoir plus sur nos certifications",
+    "learn_more": "En savoir plus →",
+    "image": "Icône certifié ISO"
+  },
+  "interface": {
+    "image": "Interface AMLBot"
+  },
+  "why": {
+    "title": "Pourquoi AMLBot?",
+    "personalized": {
+      "title": "Approche personnalisée",
+      "point1": "AMLBot offre une large gamme de solutions de conformité personnalisées pour chaque client.",
+      "point2": "Nous sommes confiants dans notre capacité à répondre à vos demandes après avoir aidé plus de 300 entreprises crypto de toutes tailles dans 25 juridictions.",
+      "image": "Icône cible"
+    },
+    "discuss_button": "Discutons-en"
+  },
+  "platform": {
+    "title": "Plateforme de conformité intégrée",
+    "point1": "Nous proposons KYT/Screening de portefeuilles, KYC, AML et plus encore pour les entreprises crypto.",
+    "point2": "L'évaluation des risques d'AMLBot est basée sur plusieurs sources de données, garantissant que nous disposons des données les plus fiables du secteur.",
+    "point3": "Nos services et solutions conviviaux rationalisent les processus de votre entreprise, éliminant la complexité des fournisseurs de conformité.",
+    "image": "Icône étoile"
+  },
+  "support": {
+    "title": "Support client",
+    "description": "AMLBot comprend l'importance d'un support client rapide et amical, c'est pourquoi nous sommes toujours là pour nos clients. Support 24/7.",
+    "note": "Une réponse pendant la nuit peut prendre un peu plus de temps",
+    "contact": "Contact →",
+    "image": "Icône avion en papier"
+  },
+  "team": {
+    "title": "Rencontrez l'équipe principale",
+    "slava": {
+      "name": "Slava Demchuk",
+      "role": "Co-fondateur",
+      "image": "Slava Demchuk"
+    },
+    "sid": {
+      "name": "Sid Panda",
+      "role": "Analyste blockchain",
+      "image": "Sid Panda"
+    },
+    "anmol": {
+      "name": "Anmol Jain",
+      "role": "VP",
+      "image": "Anmol Jain"
+    }
+  },
+  "social": {
+    "linkedin": "LinkedIn"
+  },
+  "faq": {
+    "title": "FAQ",
+    "question1": "Que montre la vérification AMLBot?",
+    "answer1": "Le résultat de base de la vérification AMLBot inclut un pourcentage de score de risque, des sources de risque et l'appartenance à la liste noire.\n\nDe plus, le résultat de la vérification peut inclure diverses informations optionnelles sur l'adresse, telles que l'appartenance au cluster, le solde réel et le montant des fonds transférés.\n\nLe résultat de la vérification peut être incomplet par rapport aux données décrites si les informations nécessaires sont manquantes.\n\nVeuillez noter que pour les blockchains en mode limité, le clustering et la valeur en pourcentage du score de risque ne sont pas disponibles. Un score de risque ne peut être fourni pour une contrepartie que si elle est liée à une entité.",
+    "question2": "Que signifie le pourcentage de score de risque?",
+    "answer2": "Le score de risque global (pourcentage) est la probabilité que l'adresse soit associée à une activité illégale.\n\nAMLBot trouve les connexions d'une adresse vérifiée à d'autres adresses sur la blockchain et avec des entités de différentes catégories, chacune avec un score de risque conditionnel différent, et calcule le score de risque global en fonction de ces connexions.\n\nLe calcul du score de risque global prend en compte la gravité du risque des connexions trouvées. Par exemple, dans le cas de connexions aux catégories d'entités Mining (0% de risque) et Darknet (100% de risque), l'impact du risque de Darknet, en tant que catégorie plus risquée, sera plus élevé, et Mining aura moins de poids dans l'évaluation des risques.",
+    "question3": "Que signifient les sources de risque?",
+    "answer3": "AMLBot vérifie l'adresse du portefeuille spécifiée pour les connexions aux services blockchain connus - entités. AMLBot regroupe conventionnellement ces services en groupes avec différents niveaux de risque d'activité illégale - catégories d'entités.\n\nLa vérification AML montre les connexions de l'adresse vérifiée à ces catégories d'entités comme sources de risque, avec lesquelles l'adresse a interagi, et le pourcentage de fonds transférés depuis/vers ces services.\n\nSur la base de toutes les sources de risque, un score de risque global est calculé, ce qui aide l'utilisateur à prendre des décisions ultérieures concernant les actifs.",
+    "question4": "Quelle est la différence entre une vérification d'adresse et une vérification de transaction?",
+    "answer4": "Une vérification d'adresse est une analyse de toutes ses connexions à d'autres adresses et entités sur les blockchains, en tenant compte des mouvements de fonds entrants et sortants.\n\nLe processus de vérification d'une transaction diffère de la vérification d'adresse, et le résultat dépend de votre côté dans la transaction. Le score de risque global concerne toujours la contrepartie.\n\nPour vérifier une transaction, vous devez spécifier le TxID et l'adresse de destination de la transaction et sélectionner votre côté dans la transaction :\n- Destinataire (vous avez reçu un dépôt sur votre portefeuille) - les adresses à partir desquelles les fonds ont été reçus sont vérifiées. Les sources de risque décrivent les services à partir desquels les expéditeurs de TX ont accumulé les fonds transférés avec une répartition en pourcentage.\n- Expéditeur (vous avez effectué un retrait de votre portefeuille) - le portefeuille qui a reçu les fonds est vérifié. Les sources de risque décrivent toutes les connexions de l'adresse du destinataire avec une répartition en pourcentage.\n\nAinsi, lors de la vérification d'une transaction, les risques pour le destinataire sont vérifiés si vous recevez des fonds, et les risques pour l'expéditeur si vous envoyez des fonds.",
+    "question5": "Comment comprendre l'évaluation des risques?",
+    "answer5": "Chaque client détermine par lui-même quel pourcentage de risque est acceptable pour lui. Conventionnellement, le score de risque peut être divisé comme suit :\n- 0-25% est un portefeuille/transaction propre ;\n- 25-75% est le niveau de risque moyen ;\n- 75%+ un tel portefeuille/transaction est considéré comme risqué.\nIl convient également de prêter attention aux sources de risque en rouge dans l'analyse détaillée, décrites dans la page",
+    "question6": "Quelles cryptomonnaies AMLBot analyse-t-il?",
+    "answer6": "AMLBot prend en charge toutes les principales blockchains et les jetons sur celles-ci. Nous ajoutons constamment la prise en charge de cryptomonnaies supplémentaires. Vous pouvez toujours vérifier la liste à jour des cryptomonnaies prises en charge dans le tableau de bord web ou dans la documentation API.",
+    "question7": "Comment AMLBot aide-t-il à vous protéger contre le blocage?",
+    "answer7": "En vérifiant les portefeuilles des contreparties avant une transaction, vous pouvez rejeter leurs actifs si le score de risque est élevé. De plus, avant de transférer des fonds à d'autres services, vous pouvez vérifier l'adresse de votre portefeuille et enregistrer le résultat (faire une capture d'écran).\n\nSi la vérification montre que vos actifs n'avaient aucun lien avec une activité illégale et que le service vous a bloqué, vous pouvez fournir le résultat enregistré pour confirmer la pureté de vos actifs.",
+    "question8": "Le risque est supérieur à 50%, mais je suis certain que l'adresse est fiable. Que faire?",
+    "answer8": "Les résultats de la vérification sont basés sur les bases de données internationales, qui sont constamment mises à jour. Ainsi, une adresse qui avait 0% de risque hier peut avoir reçu ou donné l'actif à une contrepartie risquée aujourd'hui. Dans ce cas, le score de risque changera. Si vous voulez être sûr du résultat et déterminer quelle est la cause du risque élevé, nous pouvons effectuer une vérification détaillée pour vous. Pour ce faire, envoyez-nous un email à info@amlbot.com",
+    "question9": "À quelle fréquence est-il recommandé d'effectuer des vérifications?",
+    "answer9": "La réponse à cette question dépend de votre modèle de risque unique. La recommandation générale serait d'effectuer une vérification AML chaque fois que vous interagissez avec un portefeuille ou un contrat intelligent inconnu.",
+    "question10": "À quelle vitesse le solde est-il réapprovisionné?",
+    "answer10": "Après confirmation de la transaction, le solde est réapprovisionné :\n• jusqu'à 10 minutes si le paiement a été effectué dans les 24 heures suivant l'émission de la facture,\n• jusqu'à 25 minutes si le paiement a été effectué après 24 heures suivant l'émission de la facture. Globalement, BTC, ETH, USDT et les devises fiduciaires sont traités plus rapidement que les autres cryptomonnaies.",
+    "question11": "Comment AMLBot assure-t-il la protection des données?",
+    "answer11": "AMLBot protège les données en respectant des normes rigoureuses, comme en témoignent nos certifications ISO 9001 et ISO 27001.\n\nNotre certification ISO 9001 souligne notre engagement à fournir une qualité constante et à améliorer la satisfaction client. Plus crucialement, notre certification ISO 27001 démontre notre engagement à maintenir des normes élevées de sécurité de l'information, garantissant la protection des données sensibles et la conformité réglementaire.\n\nEn savoir plus sur nos certifications ici."
+  },
+  "chat": {
+    "title": "Bonjour ! Comment puis-je vous aider?",
+    "description": "Notre équipe de support est là pour vous aider"
+  },
+  "modal": {
+    "demo_title": "Demande de démo reçue",
+    "demo_message": "Merci pour votre intérêt ! Notre équipe vous contactera bientôt pour planifier une démonstration.",
+    "wallet_title": "Simulation de vérification de portefeuille",
+    "wallet_message": "Ceci est une simulation de notre fonctionnalité de vérification de portefeuille. Dans une implémentation réelle, cela se connecterait à notre système d'analyse AML.",
+    "wallet_result": "✅ Vérification simulée terminée - Aucun risque détecté",
+    "close": "Fermer"
+  },
+  "footer": {
+    "global": "GLOBAL :",
+    "company_name": "SAFELEMENT LIMITED",
+    "address1": "BUREAU 1111, SUITE 1102, LEE GARDEN ONE, 33 HYSAN AVENUE,",
+    "address2": "CAUSEWAY BAY, HONG KONG",
+    "eu": "UNION EUROPÉENNE :",
+    "eu_company": "SAFE3 UAB",
+    "reg_code": "CODE D'ENREGISTREMENT : 306141950",
+    "eu_address": "ADRESSE : VILNIUS, J. JASINSKIO G. 16B, LT-03163",
+    "iso9001": "ISO 9001",
+    "iso27001": "ISO 27001",
+    "for_business": "POUR LES ENTREPRISES",
+    "transaction_monitoring": "Surveillance des transactions",
+    "kyt": "KYT",
+    "kyc_kyb": "KYC/KYB",
+    "amlbot_tracer": "AMLBot",
+    "tracer": "Tracer",
+    "aml_training": "Formation AML",
+    "consulting": "Consulting",
+    "for_personal": "POUR USAGE PERSONNEL",
+    "aml_chat": "Bot de chat AML",
+    "investigation": "Enquête",
+    "company": "ENTREPRISE",
+    "about": "À propos",
+    "analysis": "Analyse",
+    "certifications": "Certifications",
+    "blog": "Blog",
+    "press_kit": "Kit presse",
+    "careers": "Carrières",
+    "social_networks": "RÉSEAUX SOCIAUX",
+    "telegram": "Telegram",
+    "linkedin": "LinkedIn",
+    "x": "X",
+    "youtube": "YouTube",
+    "medium": "Medium"
+  }
+}
